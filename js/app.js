@@ -334,7 +334,7 @@
 
   // Cross-tab storage fallback
   window.addEventListener('storage', (e) => {
-    if (e.key === 'confusion_button_state_v1') {
+    if (e.key === 'confusion_button_state_v2') {
       render();
     }
   });

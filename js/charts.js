@@ -253,7 +253,7 @@
         <div id="chart-tooltip" class="chart-tooltip absolute top-4 left-4 hidden z-20 w-56 rounded-xl border border-slate-200 bg-white/95 backdrop-blur-sm p-3 shadow-lg text-xs">
           <div class="flex items-center justify-between gap-2 border-b border-slate-100 pb-1.5 mb-2">
             <span id="tt-time" class="font-bold text-slate-900 tabular-nums">10:21</span>
-            <span id="tt-topic" class="truncate text-[11px] font-medium text-indigo-600">Type Casting</span>
+            <span id="tt-topic" class="truncate text-[11px] font-medium text-indigo-600">Tools for design thinking</span>
           </div>
           <div class="space-y-1.5 tabular-nums">
             <div class="flex items-center justify-between"><span class="inline-flex items-center gap-1.5 text-slate-600"><span class="h-2 w-2 rounded-full bg-emerald-500"></span>Got it</span><span id="tt-got" class="font-semibold text-slate-900">0</span></div>

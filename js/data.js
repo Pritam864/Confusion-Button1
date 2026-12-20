@@ -4,23 +4,20 @@ window.CB_DATA = {
   // Default subjects that teachers can freely switch between, edit, or add to
   subjects: [
     {
-      id: 'cs101-number-system',
-      code: 'CS101',
-      name: 'Number System',
-      instructor: 'Prof. Ananya Mehta',
-      room: 'LH-204',
-      enrolled: 38,
+      id: 'hu103-design-thinking',
+      code: 'HU103',
+      name: 'Design Thinking',
+      instructor: 'Debasmita Sen',
+      room: '518',
+      enrolled: 50,
       threshold: 5,
-      currentTopic: 'Hexadecimal to Binary',
+      currentTopic: 'Tools for design thinking',
       topics: [
-        'Binary Basics',
-        'Decimal to Binary',
-        'Hexadecimal to Binary',
-        'Two’s Complement',
-        'Type Casting'
+        'Tools for design thinking',
+        'Module 3'
       ],
       lectureDate: 'Today · 10:00 AM – 10:50 AM',
-      // Exact default real-time status matching project brief: Got it: 22 | Unsure: 8 | Confused: 5
+      // Default real-time status: Got it: 22 | Unsure: 8 | Confused: 5
       counts: {
         gotIt: 22,
         unsure: 8,
@@ -28,26 +25,23 @@ window.CB_DATA = {
       },
       // Fixed override metadata for the initial baseline snapshot; recalculates cleanly on live edits
       baselinePostClass: {
-        mostConfusingSection: 'Type Casting',
+        mostConfusingSection: 'Tools for design thinking',
         peakConfusionTime: '10:21 AM',
         studentsAffectedPct: 63
       },
       timeline: [
-        { time: '10:05', topic: 'Binary Basics', gotIt: 28, unsure: 4, confused: 1, spike: null },
-        { time: '10:10', topic: 'Decimal to Binary', gotIt: 24, unsure: 7, confused: 2, spike: null },
-        { time: '10:15', topic: 'Hexadecimal to Binary', gotIt: 18, unsure: 9, confused: 6, spike: 'Spike started: Hex-to-Binary shortcut confused 6 students' },
-        { time: '10:18', topic: 'Hexadecimal to Binary', gotIt: 16, unsure: 10, confused: 7, spike: null },
-        { time: '10:21', topic: 'Type Casting', gotIt: 13, unsure: 11, confused: 11, spike: 'Peak confusion: Implicit vs explicit Type Casting (22 affected)' },
-        { time: '10:25', topic: 'Type Casting', gotIt: 17, unsure: 10, confused: 8, spike: null },
-        { time: '10:30', topic: 'Two’s Complement', gotIt: 20, unsure: 9, confused: 6, spike: 'Secondary dip during signed overflow examples' },
-        { time: '10:35', topic: 'Hexadecimal to Binary', gotIt: 22, unsure: 8, confused: 5, spike: null }
+        { time: '10:05', topic: 'Module 3', gotIt: 28, unsure: 4, confused: 1, spike: null },
+        { time: '10:10', topic: 'Module 3', gotIt: 24, unsure: 7, confused: 2, spike: null },
+        { time: '10:15', topic: 'Tools for design thinking', gotIt: 18, unsure: 9, confused: 6, spike: 'Spike started: Tools for design thinking framework confused 6 students' },
+        { time: '10:18', topic: 'Tools for design thinking', gotIt: 16, unsure: 10, confused: 7, spike: null },
+        { time: '10:21', topic: 'Tools for design thinking', gotIt: 13, unsure: 11, confused: 11, spike: 'Peak confusion: Applying Tools for design thinking (22 affected)' },
+        { time: '10:25', topic: 'Tools for design thinking', gotIt: 17, unsure: 10, confused: 8, spike: null },
+        { time: '10:30', topic: 'Module 3', gotIt: 20, unsure: 9, confused: 6, spike: 'Secondary dip during Module 3 activity walkthrough' },
+        { time: '10:35', topic: 'Tools for design thinking', gotIt: 22, unsure: 8, confused: 5, spike: null }
       ],
       sectionBreakdown: [
-        { topic: 'Type Casting', affectedPct: 63, confused: 11, unsure: 11, gotIt: 13 },
-        { topic: 'Hexadecimal to Binary', affectedPct: 48, confused: 7, unsure: 10, gotIt: 16 },
-        { topic: 'Two’s Complement', affectedPct: 43, confused: 6, unsure: 9, gotIt: 20 },
-        { topic: 'Decimal to Binary', affectedPct: 27, confused: 2, unsure: 7, gotIt: 24 },
-        { topic: 'Binary Basics', affectedPct: 15, confused: 1, unsure: 4, gotIt: 28 }
+        { topic: 'Tools for design thinking', affectedPct: 63, confused: 11, unsure: 11, gotIt: 13 },
+        { topic: 'Module 3', affectedPct: 31, confused: 6, unsure: 9, gotIt: 20 }
       ]
     },
     {
@@ -294,8 +288,8 @@ window.CB_DATA = {
       accent: 'emerald',
       summary: 'A student taps Got It, Unsure, or Confused on mobile or laptop with zero login required.',
       payload: `{
-  "subjectId": "cs101-number-system",
-  "topic": "Hexadecimal to Binary",
+  "subjectId": "hu103-design-thinking",
+  "topic": "Tools for design thinking",
   "status": "confused",
   "timestamp": "2026-12-19T10:21:08Z",
   "source": "web"
@@ -315,7 +309,7 @@ window.CB_DATA = {
       payload: `INSERT INTO feedback_events
   (subject_id, topic, status, logged_at)
 VALUES
-  ('cs101-number-system', 'Hexadecimal to Binary', 'confused', '10:21:08');`,
+  ('hu103-design-thinking', 'Tools for design thinking', 'confused', '10:21:08');`,
       meta: [
         { label: 'Retention', value: 'Aggregate session log' },
         { label: 'Write Path', value: 'REST POST /api/feedback' }
@@ -332,7 +326,7 @@ VALUES
   "counts": { "gotIt": 22, "unsure": 8, "confused": 5 },
   "alertActive": true,
   "peakTime": "10:21 AM",
-  "mostConfusing": "Type Casting"
+  "mostConfusing": "Tools for design thinking"
 }`,
       meta: [
         { label: 'Sync Channel', value: 'WebSocket / BroadcastChannel' },

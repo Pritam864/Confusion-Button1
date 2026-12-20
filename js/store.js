@@ -2,7 +2,7 @@
 // Supports localStorage persistence + cross-tab live sync via BroadcastChannel
 
 (function () {
-  const STORAGE_KEY = 'confusion_button_state_v1';
+  const STORAGE_KEY = 'confusion_button_state_v2';
   const CHANNEL_NAME = 'confusion_button_sync_v1';
 
   const deepClone = (obj) => JSON.parse(JSON.stringify(obj));
@@ -25,7 +25,7 @@
   }
 
   function computeAnalytics(subject) {
-    // If unmodified baseline snapshot exists on CS101, preserve exact brief values
+    // If unmodified baseline snapshot exists on HU103, preserve default values
     if (subject.baselinePostClass && !subject._dirtySinceSeed) {
       return {
         mostConfusingSection: subject.baselinePostClass.mostConfusingSection,
@@ -106,9 +106,9 @@
       dismissedAlertSubjectIds: [],
       autoSimulate: false,
       recentEvents: [
-        { id: 'ev-seed-1', subjectId: 'cs101-number-system', status: 'confused', topic: 'Hexadecimal to Binary', time: '10:35', source: 'web' },
-        { id: 'ev-seed-2', subjectId: 'cs101-number-system', status: 'unsure', topic: 'Hexadecimal to Binary', time: '10:34', source: 'esp32' },
-        { id: 'ev-seed-3', subjectId: 'cs101-number-system', status: 'gotIt', topic: 'Hexadecimal to Binary', time: '10:33', source: 'web' }
+        { id: 'ev-seed-1', subjectId: 'hu103-design-thinking', status: 'confused', topic: 'Tools for design thinking', time: '10:35', source: 'web' },
+        { id: 'ev-seed-2', subjectId: 'hu103-design-thinking', status: 'unsure', topic: 'Tools for design thinking', time: '10:34', source: 'esp32' },
+        { id: 'ev-seed-3', subjectId: 'hu103-design-thinking', status: 'gotIt', topic: 'Tools for design thinking', time: '10:33', source: 'web' }
       ],
       selectedFlowNodeId: 'flow-click',
       selectedHardwareNodeId: 'hw-buttons',
